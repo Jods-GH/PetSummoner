@@ -8,7 +8,7 @@
 ## X-Wago-ID: mNwQVeKo
 ## OptionalDeps: Ace3
 ## AddonCompartmentFunc: PetSummoner_AddonCompartmentFunction
-## IconTexture: Interface\AddOns\PetSummoner\Files\PetSummonerLogo.tga
+## IconTexture: Interface\AddOns\PetSummoner\Media\PetSummonerLogo.tga
 ## Category: Other
 ## Category-deDE: Anderes
 ## Category-esES: Otros
